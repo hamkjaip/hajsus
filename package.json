@@ -1,0 +1,25 @@
+{
+    "name": "northfield-studio-site",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "cf:dev": "npm run build && npx wrangler dev",
+        "cf:deploy": "npm run build && npx wrangler deploy"
+    },
+    "dependencies": {
+        "vue": "^3.4.0",
+        "vue-router": "^4.2.5",
+        "ant-design-vue": "^4.1.2",
+        "@ant-design/icons-vue": "^7.0.1",
+        "lodash": "^4.17.21"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^5.0.0",
+        "vite": "^5.0.0",
+        "less": "^4.2.0"
+    }
+}
