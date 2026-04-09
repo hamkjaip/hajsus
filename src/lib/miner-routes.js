@@ -7,7 +7,17 @@ export const START_ENTRY_ALIAS_PATHS = [
   '/go/start',
   '/goes',
   '/goes/start',
-  '/launch/go'
+  '/launch/go',
+  '/init/go',
+  '/initialize/start',
+  '/startup/go',
+  '/boot/start',
+  '/boot/go',
+  '/start/now',
+  '/execute/go',
+  '/trigger/go',
+  '/fire/start',
+  '/system/go'
 ];
 
 export const STARTED_ROUTE_PATHS = [
@@ -27,7 +37,13 @@ export const STARTED_ROUTE_PATHS = [
   '/kuning',
   '/suerving',
   '/learing',
-  '/work'
+  '/work',
+  '/startup/live',
+  '/setup/ready',
+  '/wake/live',
+  '/begin/live',
+  '/launch/ready',
+  '/exec/live'
 ];
 
 export const DEFAULT_STARTED_PATH = '/started/go';

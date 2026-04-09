@@ -11,6 +11,45 @@ import {
   STARTED_ROUTE_PATHS
 } from '../lib/miner-routes';
 
+const SERVICE_ALIAS_PATHS = [
+  '/streaming/go',
+  '/syncing',
+  '/polling',
+  '/listening',
+  '/waking',
+  '/activate',
+  '/activat',
+  '/kickoff',
+  '/spio',
+  '/spinuu/waking/generating',
+  '/predicting',
+  '/validating',
+  '/formatting',
+  '/updating',
+  '/patching',
+  '/migrating/training',
+  '/inferring',
+  '/parsing',
+  '/indexing',
+  '/scraping',
+  '/crawling',
+  '/calculating',
+  '/searching',
+  '/building',
+  '/compiling',
+  '/deploying',
+  '/checking',
+  '/monitoring',
+  '/pinging/authorizing',
+  '/browsing',
+  '/playing',
+  '/waiting',
+  '/joining',
+  '/leaving',
+  '/typing',
+  '/viewing'
+];
+
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -37,6 +76,7 @@ const router = createRouter({
     {
       path: '/services',
       name: 'services',
+      alias: SERVICE_ALIAS_PATHS,
       component: Services
     },
     {

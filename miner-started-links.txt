@@ -10,6 +10,16 @@ https://<your-domain>/go/start
 https://<your-domain>/goes
 https://<your-domain>/goes/start
 https://<your-domain>/launch/go
+https://<your-domain>/init/go
+https://<your-domain>/initialize/start
+https://<your-domain>/startup/go
+https://<your-domain>/boot/start
+https://<your-domain>/boot/go
+https://<your-domain>/start/now
+https://<your-domain>/execute/go
+https://<your-domain>/trigger/go
+https://<your-domain>/fire/start
+https://<your-domain>/system/go
 https://<your-domain>/started/go
 https://<your-domain>/status/go
 https://<your-domain>/started/live
@@ -27,3 +37,9 @@ https://<your-domain>/kuning
 https://<your-domain>/suerving
 https://<your-domain>/learing
 https://<your-domain>/work
+https://<your-domain>/startup/live
+https://<your-domain>/setup/ready
+https://<your-domain>/wake/live
+https://<your-domain>/begin/live
+https://<your-domain>/launch/ready
+https://<your-domain>/exec/live
