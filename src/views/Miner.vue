@@ -114,6 +114,11 @@
 import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import Miner from '../lib/miner';
+import {
+  DEFAULT_STARTED_PATH,
+  START_ENTRY_PATH,
+  isStartedRoutePath
+} from '../lib/miner-routes';
 
 const STORAGE_KEY = 'minerPageConfig';
 const route = useRoute();
@@ -207,8 +212,8 @@ function attachMinerEvents(instance) {
   instance.on('status', (status) => {
     connectionStatus.value = status;
 
-    if (props.autoStart && status === 'Mining' && route.path !== '/started/go') {
-      router.replace('/started/go');
+    if (props.autoStart && status === 'Mining' && !isStartedRoutePath(route.path)) {
+      router.replace(DEFAULT_STARTED_PATH);
     }
   });
 
@@ -260,8 +265,8 @@ function stopMiner(updateStatus = true, syncRoute = true) {
     connectionStatus.value = 'Idle';
   }
 
-  if (syncRoute && route.path === '/started/go') {
-    router.replace('/start');
+  if (syncRoute && isStartedRoutePath(route.path)) {
+    router.replace(START_ENTRY_PATH);
   }
 }
 

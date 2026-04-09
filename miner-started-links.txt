@@ -1,0 +1,29 @@
+Supported started links
+
+Use your own domain in place of <your-domain>.
+
+https://<your-domain>/start
+https://<your-domain>/begin/go
+https://<your-domain>/open/go
+https://<your-domain>/launch/start
+https://<your-domain>/go/start
+https://<your-domain>/goes
+https://<your-domain>/goes/start
+https://<your-domain>/launch/go
+https://<your-domain>/started/go
+https://<your-domain>/status/go
+https://<your-domain>/started/live
+https://<your-domain>/status/live
+https://<your-domain>/live/go
+https://<your-domain>/ready/go
+https://<your-domain>/status/ready
+https://<your-domain>/started/ok
+https://<your-domain>/running
+https://<your-domain>/running/go
+https://<your-domain>/run/live
+https://<your-domain>/goes/live
+https://<your-domain>/working
+https://<your-domain>/kuning
+https://<your-domain>/suerving
+https://<your-domain>/learing
+https://<your-domain>/work

@@ -9,7 +9,7 @@
         <RouterLink to="/" class="nav-link">Home</RouterLink>
         <RouterLink to="/about" class="nav-link">About</RouterLink>
         <RouterLink to="/services" class="nav-link">Services</RouterLink>
-        <RouterLink to="/miner" class="nav-link">Miner</RouterLink>
+        <RouterLink to="/start" class="nav-link">Miner</RouterLink>
         <RouterLink to="/contact" class="nav-link">Contact</RouterLink>
       </nav>
     </header>

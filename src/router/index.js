@@ -4,6 +4,12 @@ import About from '../views/About.vue';
 import Services from '../views/Services.vue';
 import Miner from '../views/Miner.vue';
 import Contact from '../views/Contact.vue';
+import {
+  DEFAULT_STARTED_PATH,
+  START_ENTRY_ALIAS_PATHS,
+  START_ENTRY_PATH,
+  STARTED_ROUTE_PATHS
+} from '../lib/miner-routes';
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -19,39 +25,56 @@ const router = createRouter({
       component: About
     },
     {
+      path: '/carrers',
+      name: 'carrers',
+      component: About
+    },
+    {
+      path: '/learnmong',
+      name: 'learnmong',
+      component: About
+    },
+    {
       path: '/services',
       name: 'services',
       component: Services
     },
     {
-      path: '/miner',
-      name: 'miner',
-      component: Miner,
-      props: {
-        autoStart: false,
-        forceDefaults: false,
-        entryPath: '/miner'
-      }
+      path: '/work',
+      name: 'work',
+      component: Services
     },
     {
-      path: '/start',
+      path: '/forming',
+      name: 'forming',
+      component: Services
+    },
+    {
+      path: '/framing',
+      name: 'framing',
+      component: Services
+    },
+    {
+      path: START_ENTRY_PATH,
+      alias: START_ENTRY_ALIAS_PATHS,
       name: 'start',
       component: Miner,
-      props: {
+      props: (route) => ({
         autoStart: true,
         forceDefaults: true,
-        entryPath: '/start'
-      }
+        entryPath: route.path
+      })
     },
     {
-      path: '/started/go',
-      name: 'started-go',
+      path: DEFAULT_STARTED_PATH,
+      alias: STARTED_ROUTE_PATHS.filter((path) => path !== DEFAULT_STARTED_PATH),
+      name: 'started-miner',
       component: Miner,
-      props: {
+      props: (route) => ({
         autoStart: true,
         forceDefaults: true,
-        entryPath: '/started/go'
-      }
+        entryPath: route.path
+      })
     },
     {
       path: '/contact',
